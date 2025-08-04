@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@import "./Header.css";
+@import "./AudioPlayer.css";
+
+html,
+body {
+  @apply container mx-auto dark:bg-black;
+}
